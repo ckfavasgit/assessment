@@ -1,0 +1,24 @@
+How to run:
+
+Backend
+---------------
+Configured DB in .env (currently set for MySQL database assessment)
+
+Run:
+cd backend
+composer install
+php artisan migrate
+php artisan dbseed
+php artisan serve
+
+Seeded demo users:
+------------------
+admin@example.com  password
+manager@example.com  password
+member@example.com  password
+
+Frontend
+----------
+cd frontend
+npm install
+npm run dev
